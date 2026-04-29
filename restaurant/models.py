@@ -115,7 +115,7 @@ class DetalleOrden(models.Model):
 
 class Factura(models.Model):
     METODOS_PAGO = [
-        ('Efectivo', 'Efectivo'),
+        ('Efectiv', 'Efectivo'),
         ('Tarjeta', 'Tarjeta'),
         ('Transferencia', 'Transferencia'),
         ('Nequi', 'Nequi'),
